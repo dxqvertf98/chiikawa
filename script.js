@@ -45,7 +45,7 @@ let order=[],sel=[],n=0,lock=false;
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const pic=(k,e)=>IMG[k]?'<img src="'+IMG[k]+'" alt="">':e;
 function home(){order=[];lock=false;
-  app.innerHTML=logo+'<div class="card">'+ph('start','start')+'<h1>나는 어떤 봉사자일까?</h1><p>16가지 질문으로 알아보는<br>나와 닮은 먼작귀 봉사 캐릭터 🌸</p><p class="go"><button class="btn" onclick="begin()">시작하기</button></p></div>';
+  app.innerHTML=logo+'<div class="card">'+ph('start','start')+'<h1>나는 어떤 봉사자일까?</h1><p>16가지 질문으로 알아보는<br>나와 닮은 먼작귀 봉사 캐릭터</p><p class="go"><button class="btn" onclick="begin()">시작하기</button></p></div>';
 }
 function begin(){
   order=shuf([...Array(16).keys()]);
