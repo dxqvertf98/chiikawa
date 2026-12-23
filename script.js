@@ -1,7 +1,7 @@
 const IMG={
   start:'img/start.png', // 메인 화면 사진
   '하치와레':['img/하치사진.png','img/하치설명.png'],
-  '치이카와':['img/치이사진_1.png','img/치이설명.png'],
+  '치이카와':['img/치이사진.png','img/치이설명.png'],
   '우사기':['img/우사기사진.png','img/우사기설명.png'],
   '모몽가':['img/몽가사진.png','img/몽가설명.png'],
   '시사':['img/시사사진.png','img/시사설명.png'],
