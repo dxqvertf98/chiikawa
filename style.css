@@ -1,7 +1,5 @@
-:root{--card:#fffdf6;--ink:#5b4a42;--pk:#ffb6c8;--pk2:#ff8fab;--s2:#fff0f4;--line:#7a4f4f;--h:44vh;--fh:clamp(110px,14vw,240px);--ratio:3/4;
+:root{color-scheme:light;--card:#fffdf6;--ink:#5b4a42;--pk:#ffb6c8;--pk2:#ff8fab;--s2:#fff0f4;--line:#7a4f4f;--h:44vh;--fh:clamp(110px,14vw,240px);--ratio:3/4;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#3a3350;--ink:#fff3f6;--s2:#4a4263}}
-:root[data-theme="dark"]{--card:#3a3350;--ink:#fff3f6;--s2:#4a4263}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;overflow-x:hidden;min-height:100vh;background:#bde6f6 linear-gradient(#a6daf1,#d3eef9) fixed;font-family:'Gowun Dodum','Jua',sans-serif;font-size:18px;color:var(--ink)}
