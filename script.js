@@ -12,7 +12,7 @@ const IMG={
   '세이렌':['img/세이렌사진.png','img/세이렌설명.png'],
   '한잎이':['img/한잎사진.png','img/한잎설명.png'],
   '풍뎅이':['img/풍뎅사진.png','img/풍뎅설명.png'],
-  '검은별':['img/검은별사진.png','img/검은별설명.png'],
+  '검은별':['img/검은사진.png','img/검은설명.png'],
   '별세개':['img/별사진.png','img/별세개설명.png'],
   '고블린':['img/고블린사진.png','img/고블린설명.png'],
   '시마지로':['img/시마사진.png','img/시마설명.png'],
